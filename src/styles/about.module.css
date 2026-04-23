@@ -1,0 +1,76 @@
+.main_ctnr{
+    max-width: 85%;
+    width: 800rem;
+    margin: 07rem auto;
+   text-align: center;
+   height: 100vh;
+}
+
+.main_ctnr h2{
+   font-size: 4rem;
+   font-weight: 700;
+   padding: .6rem;
+    
+    
+}
+
+.sub_ctnr{
+    display: flex;
+    flex-wrap:wrap;
+    gap: 1rem;
+    justify-content: space-between;
+}
+    
+
+
+.ctnr{
+    margin: 1rem auto;
+    text-align: start;
+    width: 30%;
+    height: 12rem;
+    border-radius: 2rem ;
+    padding: 3px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    /* background: linear-gradient(90deg,rgba(0, 0, 0, 1) 0%, rgba(64, 61, 61, 1) 56%, rgba(0, 0, 0, 1) 100%); */
+    /* background: linear-gradient(79deg,rgba(28, 27, 27, 1) 0%, rgba(92, 92, 92, 1) 50%, rgba(46, 44, 44, 1) 100%); */
+    background: linear-gradient(79deg,rgba(159, 224, 180, 1) 0%, rgba(150, 186, 123, 1) 38%, rgba(170, 181, 159, 1) 74%, rgba(178, 186, 175, 1) 100%);
+    /* background: linear-gradient(79deg,rgba(159, 224, 180, 1) 0%, rgba(150, 186, 123, 1) 38%, rgba(179, 201, 157, 1) 69%, rgba(230, 255, 148, 1) 100%); */
+
+    border: 1px solid;
+      /* background: linear-gradient(to right, red, purple); */
+}
+   
+.ctnr h4{
+   margin-left: 1rem; 
+   margin-top: 1rem;  
+   color: rgb(0, 0, 0);
+   font-weight: 700;
+   font-size: 2rem;
+}
+.F_span{
+    display: inline-block;
+    margin-top:0.5rem ;
+    margin-left: 1rem;
+    font-size: 1.2rem;
+    color: rgb(0, 0, 0);
+    font-weight: 500;
+}
+
+.S_span{
+    font-weight: 600;
+    /* display: inline-block; */
+    margin-top:0.5rem ;
+    margin-left: 0.5rem;
+    font-size: 1.1rem;
+    color:rgb(0, 0, 0);
+}
+
+
+
+
+
+    
+
+   

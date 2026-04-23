@@ -1,0 +1,9 @@
+.dark {
+  background-color: rgb(249, 113, 113);
+  color:black;
+}
+
+.light {
+  background-color: rgb(255, 255, 255);
+  color: black;
+}

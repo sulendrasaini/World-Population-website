@@ -1,0 +1,27 @@
+.toggle_switch{
+  width: 55px;
+  height: 32px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  background: #ccc;
+  padding: 4px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.circle{
+  width: 24px;
+  height: 24px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s ease;
+  font-size: 14px;
+}
+
+.move_right{
+  transform: translateX(25px);
+}

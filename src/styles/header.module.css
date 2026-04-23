@@ -1,0 +1,46 @@
+.main_container{
+    max-width: 100vw;
+    background-color: rgb(44, 43, 43);
+}
+.sub_container{
+    max-width: 100%;
+    /* width: 120rem; */
+    width: calc(100vw - 40px);
+
+    margin: 0px 0 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items:center ;
+    /* padding: 1.3rem; */
+}   
+.nav_services{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+    font-size: 1.5rem;
+    list-style: none;
+    padding: 1rem;
+}
+.navLink{
+    text-decoration: none;
+    font-size: 2rem;
+    color: rgb(33, 150, 243);
+
+    &&:hover{
+        text-decoration: underline;
+    }
+}   
+.navLink svg{
+   margin-left:  1.6rem;
+}
+
+
+.navLink:hover{
+   opacity:.9;
+  
+}
+
+.heading{
+    margin-left: 80px;
+}

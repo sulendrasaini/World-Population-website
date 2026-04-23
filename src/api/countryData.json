@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": "1.42 Billion",
+    "interestingFact": "India is the largest democracy in the world.",
+    "famous": "Taj Mahal"
+  },
+  {
+    "id": 2,
+    "countryName": "United States",
+    "capital": "Washington D.C",
+    "population": "339 Million",
+    "interestingFact": "Has the largest economy in the world.",
+    "famous": "Statue of Liberty"
+  },
+  {
+    "id": 3,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": "124 Million",
+    "interestingFact": "Japan has more than 6800 islands.",
+    "famous": "Mount Fuji"
+  },
+  {
+    "id": 4,
+    "countryName": "France",
+    "capital": "Paris",
+    "population": "65 Million",
+    "interestingFact": "Known worldwide as the city of love & lights.",
+    "famous": "Eiffel Tower"
+  },
+  {
+    "id": 5,
+    "countryName": "Brazil",
+    "capital": "Brasilia",
+    "population": "203 Million",
+    "interestingFact": "The Amazon rainforest is mostly located in Brazil.",
+    "famous": "Christ the Redeemer"
+  },
+  {
+    "id": 6,
+    "countryName": "Egypt",
+    "capital": "Cairo",
+    "population": "114 Million",
+    "interestingFact": "Famous for ancient pyramids & Pharaohs.",
+    "famous": "Great Pyramid of Giza"
+  },
+  {
+    "id": 7,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": "27 Million",
+    "interestingFact": "Home of the Great Barrier Reef, Earth’s largest coral reef.",
+    "famous": "Sydney Opera House"
+  },
+  {
+    "id": 8,
+    "countryName": "United Kingdom",
+    "capital": "London",
+    "population": "67 Million",
+    "interestingFact": "Has the oldest parliamentary democracy in the world.",
+    "famous": "Big Ben"
+  },
+   {
+    "id": 2,
+    "countryName": "United States",
+    "capital": "Washington D.C",
+    "population": "339 Million",
+    "interestingFact": "Has the largest economy in the world.",
+    "famous": "Statue of Liberty"
+  }
+]
